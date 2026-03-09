@@ -5,7 +5,7 @@ Navigation
 
 [Saja Lab & Metaverse](https://www.google.com/search?q=Saja-Lab) 🕹️
 
-[Impact & Equity](https://www.google.com/search?q=Impact-Equity) 🌍
+[Impact & Equity]🌍
 
 Technical Links
 [View Code](https://www.google.com/search?q=https://github.com/Globalyx/Harvverse) 💻
