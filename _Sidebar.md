@@ -13,3 +13,5 @@ Technical Links
 [Tokenomics](https://www.google.com/search?q=https://github.com/Globalyx/Harvverse/blob/main/tokenomics/HARVI-token.md) 🪙
 
 * **[Impact & Equity](Impact-Equity)** 🌍
+
+* **[Education & Certification](Education-Certification)** 🎓
