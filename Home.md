@@ -13,7 +13,7 @@ Quorum: 30% participation required with a simple majority for approval.
 🕹️ Saja Lab & Phygital Experience
 The Saja Lab serves as our innovation center where physical agricultural data meets the metaverse.
 
-Live MVP: You can explore our interactive simulation environment here: [Harvverse Web Prototype](https://www.google.com/search?q=https://harvverse.netlify.app/).
+Live MVP: You can explore our interactive simulation environment q=https://harvverse.netlify.app/).
 
 Dynamic Education: We use NFTs to certify sustainable farming practices and climate training.
 
