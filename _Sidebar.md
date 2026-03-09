@@ -11,3 +11,5 @@ Technical Links
 [Live Prototype](https://www.google.com/search?q=https://harvverse.netlify.app/) 🚀
 
 [Tokenomics](https://www.google.com/search?q=https://github.com/Globalyx/Harvverse/blob/main/tokenomics/HARVI-token.md) 🪙
+
+* **[Impact & Equity](Impact-Equity)** 🌍
