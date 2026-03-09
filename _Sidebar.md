@@ -15,3 +15,5 @@ Technical Links
 * **[Impact & Equity](Impact-Equity)** 🌍
 
 * **[Education & Certification](Education-Certification)** 🎓
+
+* **[Women Empowerment](Women-Empowerment)** 👩‍🌾
